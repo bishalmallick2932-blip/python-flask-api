@@ -1,0 +1,7 @@
+Flask>=3.0,<4.0
+python-dotenv>=1.0,<2.0
+argon2-cffi>=23.1,<24.0
+
+# Development / security scanning
+bandit>=1.7,<2.0
+semgrep>=1.70,<2.0
